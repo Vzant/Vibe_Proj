@@ -1,0 +1,13 @@
+Flask==2.2.5
+Pillow==9.5.0
+Werkzeug==2.2.3
+watchdog==2.1.9
+
+# Dev / test
+pytest==7.4.0
+
+# Optional (for advanced face recognition):
+# face_recognition
+# opencv-python
+
+# Tip: pin versions if you need reproducible installs, e.g. flask==2.1.0
